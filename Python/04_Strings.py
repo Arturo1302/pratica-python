@@ -8,8 +8,13 @@ print( "Mi nombre es " + name + " " + surname + " y tengo " + str(age) + " años
 
 ejemplo_de_cadena = "hola mundo"
 print( ejemplo_de_cadena.capitalize() ) # Primera letra mayuscula
+
 print( ejemplo_de_cadena.upper() )  # Convierte a mayusculas
+
 print( ejemplo_de_cadena.lower() )  # Convierte a minusculas
+
 print( ejemplo_de_cadena.count("o") ) # Cuenta cuantas veces aparece la letra o
+
 print( ejemplo_de_cadena.replace("mundo", "Python") ) # Reemplaza la palabra mundo por Python
+
 print( ejemplo_de_cadena )  # La cadena original no cambia
